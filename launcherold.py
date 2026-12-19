@@ -5,6 +5,10 @@ from colorama import Fore, Style
 import time
 import sys
 
+#UNVICODED VERSION
+
+
+
 # Target directory for the executable
 if getattr(sys, 'frozen', False):
     BASE_DIR = os.path.dirname(sys.executable)
